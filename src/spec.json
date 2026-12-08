@@ -1,0 +1,257 @@
+{
+  "title": "Sportello pratiche e scadenze",
+  "description": "Elenco delle richieste inviate allo sportello, con stato aggiornato e scadenza prevista.",
+  "accent": "indigo",
+  "pages": [
+    {
+      "id": "richieste-sportello",
+      "title": "Richieste allo sportello",
+      "description": "Consulta le pratiche ricevute e invia una nuova richiesta. Stato e scadenza sono visibili insieme ai dati essenziali.",
+      "metrics": [
+        {
+          "label": "Pratiche aperte",
+          "value": "18"
+        },
+        {
+          "label": "In lavorazione",
+          "value": "9"
+        },
+        {
+          "label": "In attesa di integrazione",
+          "value": "5"
+        },
+        {
+          "label": "Scadono entro 7 giorni",
+          "value": "4"
+        }
+      ],
+      "columns": [
+        "Numero pratica",
+        "Servizio richiesto",
+        "Data invio",
+        "Scadenza",
+        "Stato"
+      ],
+      "rows": [
+        [
+          "SP-2025-041",
+          "Attestazione di residenza",
+          "03/06/2025",
+          "18/06/2025",
+          "In lavorazione"
+        ],
+        [
+          "SP-2025-042",
+          "Accesso agli atti",
+          "04/06/2025",
+          "19/06/2025",
+          "In attesa di integrazione"
+        ],
+        [
+          "SP-2025-043",
+          "Occupazione temporanea",
+          "05/06/2025",
+          "20/06/2025",
+          "Ricevuta"
+        ],
+        [
+          "SP-2025-044",
+          "Contributo per utenze",
+          "06/06/2025",
+          "21/06/2025",
+          "In lavorazione"
+        ],
+        [
+          "SP-2025-045",
+          "Iscrizione al servizio mensa",
+          "07/06/2025",
+          "22/06/2025",
+          "In attesa di integrazione"
+        ],
+        [
+          "SP-2025-046",
+          "Autorizzazione insegna",
+          "08/06/2025",
+          "23/06/2025",
+          "Ricevuta"
+        ],
+        [
+          "SP-2025-047",
+          "Certificato di destinazione",
+          "09/06/2025",
+          "24/06/2025",
+          "In lavorazione"
+        ],
+        [
+          "SP-2025-048",
+          "Richiesta sala civica",
+          "10/06/2025",
+          "25/06/2025",
+          "Ricevuta"
+        ]
+      ],
+      "form": [
+        "Numero pratica",
+        "Servizio richiesto",
+        "Data invio",
+        "Scadenza",
+        "Stato"
+      ]
+    },
+    {
+      "id": "scadenze-imminenti",
+      "title": "Scadenze imminenti",
+      "description": "Pratiche con termine previsto nei prossimi giorni, per agevolare la presa in carico e il monitoraggio.",
+      "metrics": [
+        {
+          "label": "Entro 3 giorni",
+          "value": "2"
+        },
+        {
+          "label": "Entro 7 giorni",
+          "value": "4"
+        },
+        {
+          "label": "Pratiche assegnate",
+          "value": "6"
+        }
+      ],
+      "columns": [
+        "Numero pratica",
+        "Servizio richiesto",
+        "Scadenza",
+        "Stato",
+        "Ufficio incaricato"
+      ],
+      "rows": [
+        [
+          "SP-2025-051",
+          "Concessione occupazione",
+          "16/06/2025",
+          "In lavorazione",
+          "Ufficio Vela"
+        ],
+        [
+          "SP-2025-052",
+          "Accesso agli atti",
+          "17/06/2025",
+          "In attesa di integrazione",
+          "Ufficio Nubi"
+        ],
+        [
+          "SP-2025-053",
+          "Attestazione di residenza",
+          "18/06/2025",
+          "Ricevuta",
+          "Ufficio Lumo"
+        ],
+        [
+          "SP-2025-054",
+          "Contributo per utenze",
+          "19/06/2025",
+          "In lavorazione",
+          "Ufficio Vela"
+        ],
+        [
+          "SP-2025-055",
+          "Iscrizione al servizio mensa",
+          "20/06/2025",
+          "In attesa di integrazione",
+          "Ufficio Nubi"
+        ],
+        [
+          "SP-2025-056",
+          "Autorizzazione insegna",
+          "21/06/2025",
+          "Ricevuta",
+          "Ufficio Lumo"
+        ]
+      ],
+      "form": [
+        "Numero pratica",
+        "Servizio richiesto",
+        "Scadenza",
+        "Stato",
+        "Ufficio incaricato"
+      ]
+    },
+    {
+      "id": "richieste-da-integrare",
+      "title": "Richieste da integrare",
+      "description": "Elenco delle pratiche per cui è necessario completare o correggere le informazioni trasmesse.",
+      "metrics": [
+        {
+          "label": "Da integrare",
+          "value": "5"
+        },
+        {
+          "label": "In attesa da oltre 5 giorni",
+          "value": "2"
+        },
+        {
+          "label": "Termine medio",
+          "value": "6 giorni"
+        }
+      ],
+      "columns": [
+        "Numero pratica",
+        "Servizio richiesto",
+        "Data richiesta integrazione",
+        "Scadenza integrazione",
+        "Stato"
+      ],
+      "rows": [
+        [
+          "SP-2025-042",
+          "Accesso agli atti",
+          "08/06/2025",
+          "19/06/2025",
+          "In attesa di integrazione"
+        ],
+        [
+          "SP-2025-045",
+          "Iscrizione al servizio mensa",
+          "09/06/2025",
+          "22/06/2025",
+          "In attesa di integrazione"
+        ],
+        [
+          "SP-2025-059",
+          "Contributo per utenze",
+          "10/06/2025",
+          "24/06/2025",
+          "In attesa di integrazione"
+        ],
+        [
+          "SP-2025-061",
+          "Richiesta sala civica",
+          "11/06/2025",
+          "25/06/2025",
+          "In attesa di integrazione"
+        ],
+        [
+          "SP-2025-063",
+          "Autorizzazione insegna",
+          "12/06/2025",
+          "26/06/2025",
+          "In attesa di integrazione"
+        ],
+        [
+          "SP-2025-066",
+          "Attestazione di residenza",
+          "13/06/2025",
+          "27/06/2025",
+          "In attesa di integrazione"
+        ]
+      ],
+      "form": [
+        "Numero pratica",
+        "Servizio richiesto",
+        "Data richiesta integrazione",
+        "Scadenza integrazione",
+        "Stato"
+      ]
+    }
+  ],
+  "layout": "sportello"
+}
